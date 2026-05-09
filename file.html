@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Suite de Lujo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            color: #d4af37;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: #ccc;
+            font-style: italic;
+        }
+
+        .gallery {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .image-card {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .image-card .caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            padding: 40px 20px 20px;
+            font-size: 1rem;
+            color: #fff;
+        }
+
+        /* Imagen destacada (primera) */
+        .featured {
+            grid-column: 1 / -1;
+        }
+
+        .featured img {
+            height: 450px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .heart {
+            color: #d4af37;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>✨ Vuestra Suite ✨</h1>
+        <p class="subtitle">Un regalo especial para vosotros</p>
+    </header>
+
+    <main class="gallery">
+
+        <!-- IMAGEN DESTACADA (principal) -->
+        <div class="image-card featured">
+            <img src="TU_IMAGEN_1.jpg" alt="Vista principal de la suite">
+            <div class="caption">Vista principal de la suite</div>
+        </div>
+
+        <!-- RESTO DE IMÁGENES -->
+        <div class="image-card">
+            <img src="TU_IMAGEN_2.jpg" alt="Dormitorio">
+            <div class="caption">Dormitorio</div>
+        </div>
+
+        <div class="image-card">
+            <img src="TU_IMAGEN_3.jpg" alt="Baño de mármol">
+            <div class="caption">Baño de mármol</div>
+        </div>
+
+        <div class="image-card">
+            <img src="TU_IMAGEN_4.jpg" alt="Sala de estar">
+            <div class="caption">Sala de estar</div>
+        </div>
+
+        <div class="image-card">
+            <img src="TU_IMAGEN_5.jpg" alt="Terraza con vistas">
+            <div class="caption">Terraza con vistas</div>
+        </div>
+
+        <div class="image-card">
+            <img src="TU_IMAGEN_6.jpg" alt="Detalles">
+            <div class="caption">Detalles</div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Con mucho cariño <span class="heart">♥</span></p>
+    </footer>
+
+</body>
+</html>
